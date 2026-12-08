@@ -1,0 +1,16 @@
+# Configuración local con contraseñas: NUNCA subir
+plazas-ui/api/config.php
+plazas-ui/api/config_correo.php
+
+# Respaldos y archivos temporales
+*.bak
+*.log
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/

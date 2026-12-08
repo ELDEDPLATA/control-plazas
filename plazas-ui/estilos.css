@@ -1,0 +1,130 @@
+/* Estilos del sistema. Colores base en :root; los bloques están separados por comentarios. */
+:root{--navy:#12294b;--side:#132f52;--bg:#f3f5f8;--or:#f47b20;--bd:#e3e7ee;--mut:#6b7a90}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--navy);font-size:14px}
+a{color:inherit;text-decoration:none}h1{margin:0 0 4px;font-size:28px;font-weight:700;letter-spacing:-.2px}h2{font-size:22px}h3{font-size:18px;margin:0 0 4px}p.sub{margin:0 0 18px;color:var(--mut);font-size:15px;line-height:1.45}
+.btn{background:var(--or);color:#fff;border:0;border-radius:8px;padding:10px 16px;font-weight:600;cursor:pointer}
+.btn.sec{background:#e9edf3;color:var(--navy)}input,select{width:100%;padding:11px;border:1px solid var(--bd);border-radius:8px;font:inherit;background:#fff}
+label{display:block;font-size:12px;color:var(--mut);margin-bottom:4px}.fg{margin-bottom:14px}.err{color:#c0262d;font-size:12px;margin-top:4px}
+.login{display:grid;grid-template-columns:40% 60%;min-height:100vh}.hero{background:var(--side);color:#fff;padding:40px}.hero h2{font-size:38px;font-weight:400;margin-top:60px}
+.card{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:24px}.login .card{max-width:600px;margin:50px auto}
+.app{display:grid;grid-template-columns:240px 1fr;min-height:100vh}.side{background:var(--side);color:#cfd8e6;padding:18px;display:flex;flex-direction:column;gap:6px}
+.side .brand{color:#fff;font-weight:700;margin-bottom:18px}.side a{padding:11px 12px;border-radius:8px;display:flex;justify-content:space-between}
+.side a.on{background:var(--or);color:#fff}.side a.lock{opacity:.45;pointer-events:none}.side .bot{margin-top:auto;font-size:12px}
+.top{display:flex;justify-content:space-between;align-items:center;background:#fff;padding:12px 28px;border-bottom:1px solid var(--bd)}
+.main{padding:24px 28px}.head{display:flex;justify-content:space-between;align-items:flex-start}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:18px}.kpi{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:16px}
+.kpi b{font-size:34px;display:block}.kpi span{color:var(--mut);font-size:12px}
+.tools{display:flex;gap:10px;margin-bottom:12px}.tools input{max-width:300px}.tools select{max-width:190px}
+table{width:100%;border-collapse:collapse;background:#fff}th{text-align:left;font-size:12px;color:var(--mut);padding:12px;border-bottom:1px solid var(--bd)}
+td{padding:12px;border-bottom:1px solid var(--bd)}td small{display:block;color:var(--mut)}table.dark th{background:var(--navy);color:#fff}
+.b{padding:3px 10px;border-radius:99px;font-size:12px;font-weight:600}.Ocupada,.Aprobado,.Vigente{background:#dfeafc;color:#1e4fa8}
+.Libre,.Vacante{background:#ddf5e6;color:#1b7f4b}.Licencia,.Observado{background:#ffe9cf;color:#a35a00}.Revision{background:#e3f1fb;color:#1c6fa3}.Inactivo{background:#fbd9d9;color:#a32626}
+.pag{display:flex;justify-content:space-between;align-items:center;padding:12px;background:#fff;color:var(--mut)}.pag button{margin-left:4px;border:1px solid var(--bd);background:#fff;border-radius:6px;padding:5px 10px;cursor:pointer}.pag .on{background:var(--navy);color:#fff}
+.nota{background:#eaf2fd;border-radius:10px;padding:12px;margin-bottom:14px}.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.form{display:grid;grid-template-columns:2fr 1fr;gap:18px}
+.calc input{width:80px}.tot{font-weight:700}
+@media(max-width:900px){.login,.app,.form,.kpis{grid-template-columns:1fr}.side{display:none}}
+.Cancelada{background:#e6e8ec;color:#555}.lnk{color:#c0262d;font-size:12px}
+.PENDIENTE{background:#ffe9cf;color:#a35a00}.ACTIVA{background:#ddf5e6;color:#1b7f4b}.RECHAZADA,.INACTIVA,.BLOQUEADA{background:#fbd9d9;color:#a32626}.acc{white-space:nowrap}.acc select{width:auto;padding:6px}.acc button{padding:6px 10px;font-size:12px}pre.res{background:#fff;border:1px solid var(--bd);border-radius:8px;padding:12px;white-space:pre-wrap}
+
+/* ---- Menú de usuario (esquina superior derecha) ---- */
+.menu-user{display:flex;align-items:center;gap:16px;position:relative}
+.avatar{background:none;border:0;display:flex;gap:10px;align-items:center;cursor:pointer;color:var(--navy);text-align:left;font:inherit}
+.avatar small{display:block;color:var(--mut);font-size:12px}
+.ini{width:36px;height:36px;border-radius:50%;background:#dfeafc;display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+.campana{cursor:pointer}
+.dd{display:none;position:absolute;right:0;top:50px;background:#fff;border:1px solid var(--bd);border-radius:10px;min-width:190px;box-shadow:0 8px 24px rgba(18,41,75,.15);z-index:5}
+.dd.on{display:block}.dd a{display:block;padding:11px 14px}.dd a:hover{background:var(--bg)}
+.mut{color:#8a97aa}
+
+/* ---- Selector de tipo (radio) ---- */
+.radio{display:inline-flex;align-items:center;gap:6px;margin-right:22px;color:var(--navy);font-size:14px}
+.radio input{width:auto}
+
+/* ---- Enlaces de acciones y botón de peligro ---- */
+.lnk.azul{color:#1e4fa8;margin-right:10px}
+.btn.peligro{background:#c0262d}
+.BAJA{background:#e6e8ec;color:#555}
+
+/* ---- Barra de acciones en masa ---- */
+.barra{background:#eaf2fd;border-radius:10px;padding:10px 14px;margin-bottom:10px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.barra .btn{padding:7px 12px;font-size:13px}
+
+/* ---- Convocatorias ---- */
+textarea{width:100%;padding:11px;border:1px solid var(--bd);border-radius:8px;font:inherit;background:#fff;resize:vertical}
+.listaPlazas{max-height:230px;overflow:auto;border:1px solid var(--bd);border-radius:8px;padding:8px 12px;background:#fff}
+.listaPlazas .fila{display:flex;margin:6px 0;font-size:13px}
+
+/* ---- Portada del login: título del Tec ---- */
+.hero{display:flex;align-items:center;justify-content:center;text-align:center}
+.hero-centro{max-width:520px}
+.hero-sello{font-size:20px;letter-spacing:.14em;color:#f2c14e;font-weight:700}
+.hero-titulo{font-size:46px;line-height:1.1;margin:18px 0 28px;color:#fff;font-weight:800}
+.hero-lema{font-size:26px;line-height:1.35;color:#cfd8e6;margin:0}
+.ok{color:#1b7f4b;font-size:14px;margin:6px 0}
+
+
+/* ---- Botón Regresar ---- */
+.regreso{padding:16px 28px 0}
+.regreso:empty{display:none}
+a.btn{display:inline-block}
+
+/* ---- Validación en vivo ---- */
+.invalido{border-color:#c0262d !important;background:#fff6f6 !important}
+.aviso-campo{color:#c0262d;font-size:13px;margin-top:4px}
+
+
+/* ---- v2.6: botones de acción (con ícono) para que se vean como botones ---- */
+.ba{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:8px;border:1.5px solid currentColor;font:inherit;font-size:12.5px;font-weight:600;cursor:pointer;background:#fff;text-decoration:none;line-height:1.2;margin:2px 6px 2px 0;white-space:nowrap;transition:background .15s,color .15s}
+.ba:hover{color:#fff !important}
+.ba:focus-visible{outline:3px solid #9cc2f5;outline-offset:1px}
+.ba.editar{color:#1e4fa8}.ba.editar:hover{background:#1e4fa8}.ba.editar::before{content:"\270E";font-size:15px}
+.ba.baja{color:#c0262d}.ba.baja:hover{background:#c0262d}.ba.baja::before{content:"\2296";font-size:15px}
+.ba.eliminar{color:#c0262d;background:#fdeeee}.ba.eliminar:hover{background:#c0262d}.ba.eliminar::before{content:"\1F5D1";font-size:14px}
+.ba.restaurar{color:#1b7f4b}.ba.restaurar:hover{background:#1b7f4b}.ba.restaurar::before{content:"\21BA";font-size:15px}
+.ba.guardar{color:#1e4fa8}.ba.guardar:hover{background:#1e4fa8}.ba.guardar::before{content:"\2713";font-size:14px}
+.btn.ico-basura::before{content:"\1F5D1  "}
+.btn[title],.ba[title]{cursor:pointer}
+
+/* ---- Avisos de éxito / error (esquina inferior derecha) ---- */
+#toasts{position:fixed;right:20px;bottom:20px;display:flex;flex-direction:column;gap:8px;z-index:50}
+.toast{background:#1b7f4b;color:#fff;padding:12px 18px;border-radius:10px;box-shadow:0 8px 24px rgba(18,41,75,.25);font-size:14px;max-width:380px;transition:opacity .4s,transform .4s}
+.toast.err{background:#c0262d}.toast.sale{opacity:0;transform:translateY(8px)}
+
+/* ---- Importar datos: pasos y vista previa ---- */
+.paso{display:flex;gap:14px;align-items:flex-start;margin-bottom:6px}
+.paso>.num{flex:0 0 30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.paso>div{flex:1}
+.cols-lista{margin:6px 0 0;padding-left:18px;color:var(--navy)}
+.cols-lista li{margin:2px 0}
+.chip{display:inline-block;background:#e9edf3;border-radius:99px;padding:2px 10px;margin:2px 4px 2px 0;font-size:12px}
+.chip.obl{background:#ffe9cf;color:#a35a00}
+.chip.mal{background:#fbd9d9;color:#a32626}
+.previa{overflow:auto;max-height:220px;border:1px solid var(--bd);border-radius:8px;margin:8px 0}
+.previa table{font-size:12px}.previa td,.previa th{padding:6px 8px;white-space:nowrap}
+.resumen-imp{display:flex;gap:12px;margin:10px 0}
+.resumen-imp div{flex:1;border-radius:10px;padding:12px;text-align:center;font-size:13px}
+.resumen-imp b{display:block;font-size:28px}
+.resumen-imp .bien{background:#ddf5e6;color:#1b7f4b}.resumen-imp .mal{background:#fbd9d9;color:#a32626}
+.lista-err{max-height:200px;overflow:auto;background:#fff6f6;border:1px solid #f0c9c9;border-radius:8px;padding:8px 12px;font-size:13px;margin:0}
+.lista-err li{margin:3px 0}
+
+/* ---- Detalle de plazas afectadas (dictámenes) ---- */
+.detalle-plazas{background:#f3f7fd;border:1px solid #d5e2f6;border-radius:8px;padding:8px 12px;margin-top:8px;font-size:13px}
+.detalle-plazas li{margin:3px 0}
+.ayuda-inline{background:#eaf2fd;border-radius:10px;padding:12px 14px;margin-top:14px;font-size:13px;line-height:1.5}
+
+/* ---- Inicio de sesión en una sola pantalla ---- */
+.login{height:100vh;min-height:0;overflow:hidden}
+.login>section:last-child{display:flex;align-items:center;justify-content:center;overflow:auto;padding:16px}
+.login .card{margin:0;width:min(520px,100%);padding:22px 26px}
+.login h1{font-size:25px}
+.login p.sub{margin-bottom:12px}
+.login .fg{margin-bottom:10px}
+.login input{padding:9px 11px}
+.tabs{display:flex;gap:6px;margin-bottom:14px;border-bottom:2px solid var(--bd)}
+.tabs button{flex:1;background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:10px;font:inherit;font-weight:600;color:var(--mut);cursor:pointer}
+.tabs button.on{color:var(--navy);border-bottom-color:var(--or)}
+.hero-titulo{font-size:42px}
+@media(max-width:900px){.login{height:auto;overflow:visible}}
+
+.ba.abrir{color:#1e4fa8}.ba.abrir:hover{background:#1e4fa8}.ba.abrir::before{content:"\25B8";font-size:14px}
